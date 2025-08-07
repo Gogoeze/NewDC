@@ -1,0 +1,22 @@
+@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+
+@layer utilities {
+  .bg-card-gradient {
+    background: linear-gradient(to right, hsl(249, 99%, 64%), hsl(278, 94%, 30%));
+  }
+  .bg-card-front {
+    background-image: url('/assets/bg-card-front.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+  }
+}
+.font-space {
+  font-family: 'Space Grotesk', sans-serif;
+}
+ 
