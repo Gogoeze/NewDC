@@ -1,7 +1,8 @@
 import React from "react";
 
-const CardDisplay = ({ name, number, expiry, cvc }) => {
+const CardBack = ({ name, number, expiry, cvc }) => {
   return (
+    <div className="absolute flex flex-col items-center gap-4 mt-48 ml-48 pt-36">
     <div className="flex flex-col items-center gap-4">
       {/* Back of Card */}
       <div className="w-80 h-44 rounded-lg bg-gray-200 text-gray-800 shadow-lg relative">
@@ -11,7 +12,8 @@ const CardDisplay = ({ name, number, expiry, cvc }) => {
         </div>
       </div>
     </div>
+    </div>
   );
 };
 
-export default CardDisplay;
+export default CardBack;
